@@ -1,0 +1,103 @@
+.playlist-page-container {
+  background: linear-gradient(0deg, rgba(20,20,20,1) 40%, rgb(255, 200, 163) 100%);
+}
+
+.playlist-details-container {
+  height: 16rem;
+  display: flex;
+  align-items: end;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.playlist-image {
+  width: 12rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.playlist-data-container {
+  text-shadow: 1px 1px 5px black;
+}
+
+.playlist-data-text {
+  font-size: 0.8rem;
+  font-weight: 300;
+}
+
+.playlist-owner-image {
+  width: 1.4rem;
+  aspect-ratio: 1;
+  font-size: 1.4rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100%;
+  margin-right: 0.25rem;
+}
+
+.playlist-track-table {
+  display: block;
+  padding: 2rem;
+}
+
+.playlist-thead, .playlist-tbody {
+  display: block;
+}
+
+.playlist-table-row {
+  width: 100%;
+  display: grid;
+  padding-inline: 1rem;
+}
+
+.playlist-table-row-header {
+  border-bottom: 0.1px solid gray;
+}
+
+.playlist-table-header {
+  padding: 0.5rem 0;
+  text-align: left;
+  color: gray;
+  font-weight: normal;
+  font-size: 0.8rem;
+}
+
+.playlist-track-title {
+  padding: 0.8rem 0;
+  font-size: 0.8rem;
+}
+
+.playlist-track-album-image {
+  width: 2.75rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.2rem;
+}
+
+.playlist-track-detail {
+  padding: 1.55rem 0;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.playlist-table-row-detail:hover {
+  background-color: rgb(41, 41, 41);
+  cursor: pointer;
+}
+
+.playlist-delete-track-button {
+  text-align: center;
+}
+
+.playlist-delete-track-button:hover {
+  color: white;
+}
+
+.playlist-clipped-text {
+  overflow-x: hidden;
+  max-width: 70%;
+  text-overflow: ellipsis;
+  color: gray;
+}

@@ -1,0 +1,15 @@
+.account-navbar-njotify-logo {
+    width: 6rem;
+    height: max-content;
+    cursor: pointer;
+}
+
+.account-navbar-container {
+    padding: 1rem;
+    width: 1000px;
+    max-width: 100vw;
+}
+
+.account-navbar-profile-logo {
+    font-size: 2rem;
+}

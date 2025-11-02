@@ -1,0 +1,35 @@
+.top-bar-icon {
+    font-size: 1.6rem;
+    cursor: pointer;
+    width: 1.6rem;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 100%;
+}
+
+.top-bar-dropdown-container{
+    position: relative;
+}
+
+.top-bar-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: rgb(80, 80, 80);
+    border-radius: 4px;
+    z-index: 1000;
+    padding: 0.2rem;
+}
+
+.top-bar-dropdown-item {
+    padding: 0.7rem 1.2rem;
+    border-radius: 2px;
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.top-bar-dropdown-item:hover {
+    background-color: rgb(100, 100, 100);
+}

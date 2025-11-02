@@ -1,0 +1,57 @@
+.your-posts-banner-image {
+  height: 16rem;
+  background-size: cover;
+  background-position: center;
+  text-shadow: 1px 1px 5px black;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 2rem;
+}
+
+.your-posts-verify-logo {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 100%;
+}
+
+.your-posts-username {
+  font-size: 2.4rem;
+  font-weight: bold;
+}
+
+.your-posts-content-container {
+  padding: 1.8rem 3.3rem;
+}
+
+.your-posts-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.your-posts-discography-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.your-posts-album-image {
+  aspect-ratio: 1;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.your-posts-discography-item {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.your-posts-create-music {
+  background-color: rgba(0, 0, 0, 0.25);
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  transition: 1s;
+}

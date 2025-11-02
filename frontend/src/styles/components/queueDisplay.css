@@ -1,0 +1,23 @@
+.queue-display-container {
+  background-color: rgb(34, 34, 34);
+  flex-grow: 1;
+  border-radius: 0.6rem;
+  padding: 1rem;
+}
+
+.queue-section {
+  
+}
+
+.queue-song:hover {
+  background-color: rgb(60, 60, 60);
+  cursor: pointer;
+}
+
+.queue-song-image {
+  width: 3rem;
+  aspect-ratio: 1;
+  border-radius: 0.3rem;
+  object-fit: cover;
+  object-position: center;
+}

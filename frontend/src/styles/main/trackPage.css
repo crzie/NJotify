@@ -1,0 +1,164 @@
+.track-page-container {
+  background: linear-gradient(0deg, rgba(20,20,20,1) 40%, rgb(0, 44, 85) 100%);
+}
+
+.track-details-container {
+  height: 16rem;
+  display: flex;
+  align-items: end;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.track-album-image {
+  width: 12rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.track-data-container {
+  text-shadow: 1px 1px 5px black;
+}
+
+.track-data-text {
+  font-size: 0.8rem;
+  font-weight: 300;
+}
+
+.track-owner-image {
+  width: 1.4rem;
+  aspect-ratio: 1;
+  font-size: 1.4rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100%;
+  margin-right: 0.25rem;
+}
+
+.track-add-playlist-button {
+  padding: 0.3rem;
+  background: none;
+  border: 2.5px solid gray;
+  margin-left: 0.6rem;
+}
+
+.track-add-playlist-dropdown {
+  position: absolute;
+  top: 130%;
+  left: 20%;
+  background-color: rgb(80, 80, 80);
+  border-radius: 4px;
+  z-index: 1000;
+  padding: 0.2rem;
+}
+
+.track-playlists-container {
+  max-height: 16.1rem;
+  min-width: 18.35rem;
+  overflow-y: auto;
+}
+
+.track-dropdown-item {
+  white-space: nowrap;
+  padding: 0.8rem;
+  cursor: pointer;
+}
+
+.track-dropdown-item:hover {
+  background-color: rgb(100, 100, 100);
+}
+
+.track-table {
+  display: block;
+  padding: 1.4rem;
+}
+
+.track-tbody {
+  display: block;
+}
+
+.track-popular-tr {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 24px 1fr 200px 36px;
+  padding-inline: 1rem;
+}
+
+.track-popular-tr:hover {
+  background-color: rgb(41, 41, 41);
+  cursor: pointer;
+}
+
+.track-popular-title {
+  /* padding: 1rem 0; */
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.track-table-detail {
+  padding: 0.8rem 0;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.track-popular-album-image {
+  width: 2.2rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.2rem;
+}
+
+
+.track-album-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 1rem 0;
+  background-color: rgb(30, 30, 30);
+}
+
+.track-same-album-image {
+  width: 4rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  cursor: pointer;
+}
+
+.track-same-album-table {
+  display: block;
+  padding: 0 1rem;
+  margin-top: 0.2rem;
+}
+
+.track-same-album-title {
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.track-same-album-tr {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 24px 1fr 36px;
+  padding-inline: 1rem;
+}
+
+.track-same-album-tr:hover {
+  background-color: rgb(41, 41, 41);
+  cursor: pointer;
+}
+
+.track-same-album-creator {
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.track-same-table-detail {
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: gray;
+}

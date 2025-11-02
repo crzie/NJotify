@@ -1,0 +1,71 @@
+.normal-profile-info-container {
+  height: 18rem;
+  padding: 1rem 1.6rem;
+  display: flex;
+  align-items: end;
+  gap: 1rem;
+}
+
+.normal-profile-user-image {
+  width: 12rem;
+  aspect-ratio: 1;
+  background-color: rgb(57, 57, 57);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 0 12px 3px rgba(0, 0, 0, 0.4);
+}
+
+.normal-profile-card-container {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.normal-profile-card {
+  padding: 1rem 1rem 1.6rem;
+  border-radius: 0.4rem;
+}
+
+.normal-profile-card:hover {
+  background-color: rgb(30, 30, 30);
+}
+
+.normal-profile-playlist-image {
+  width: 10rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.2rem;
+}
+
+.normal-profile-follow-image {
+  width: 10rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100%;
+  background-color: rgb(57, 57, 57);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.normal-profile-edit-prompt {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+}

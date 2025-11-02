@@ -1,0 +1,9 @@
+.right-bar-container {
+  width: 350px;
+  min-width: 350px;
+  min-height: 100%;
+  padding: 0.2rem;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}

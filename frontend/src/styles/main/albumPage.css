@@ -1,0 +1,111 @@
+.album-page-container {
+  background: linear-gradient(0deg, rgba(20,20,20,1) 40%, rgba(69,6,6,1) 100%);
+}
+
+.album-details-container {
+  height: 16rem;
+  display: flex;
+  align-items: end;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.album-owner-image {
+  width: 1.4rem;
+  aspect-ratio: 1;
+  font-size: 1.4rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100%;
+  margin-right: 0.25rem;
+}
+
+.album-image {
+  width: 12rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.album-data-text {
+  font-size: 0.8rem;
+  font-weight: 300;
+}
+
+.album-data-container {
+  text-shadow: 1px 1px 5px black;
+}
+
+.album-track-table {
+  display: block;
+  padding: 2rem;
+}
+
+.album-thead, .album-tbody {
+  display: block;
+}
+
+.album-table-header {
+  padding: 0.5rem 0;
+  text-align: left;
+  color: gray;
+  font-weight: normal;
+}
+
+.album-table-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 60px 1fr 120px 100px;
+  padding-inline: 1rem;
+}
+
+.album-table-row-header {
+  border-bottom: 0.1px solid gray;
+}
+
+.album-track-detail {
+  padding: 0.8rem 0;
+  color: gray;
+}
+
+.album-track-title {
+  padding: 0.8rem 0;
+  font-size: 0.8rem;
+}
+
+.album-track-album-image {
+  width: 1.8rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.2rem;
+}
+
+.album-table-row-detail:hover {
+  background-color: rgb(41, 41, 41);
+  cursor: pointer;
+}
+
+.album-more-by-artist-container {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.album-other-album-image {
+  width: 10rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.album-other-album-name {
+  font-weight: normal;
+  margin-top: 0.5rem;
+}
+
+.album-other-album-year {
+  color: gray;
+  margin-top: 0.1rem;
+}

@@ -1,0 +1,72 @@
+.create-music-top {
+  height: 12rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 2rem;
+  background: linear-gradient(0deg, rgb(20, 20, 20) 0%, green 80%, rgb(20, 20, 20) 100%);
+  text-shadow: 1px 1px 5px black;
+}
+
+.create-music-title {
+  font-size: 3rem;
+}
+
+.create-music-form-container {
+  padding: 2rem;
+  display: flex;
+  margin-top: 1rem;
+}
+
+.create-music-album-picture {
+  border: 2px gray dashed;
+  min-width: 250px;
+  height: 250px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-right: 1.2rem;
+}
+
+.create-music-textbox {
+  background-color: inherit;
+  border: solid gray 1px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  font-size: 0.8rem;
+  min-width: 120px;
+  flex-grow: 7;
+}
+
+.create-music-audio-upload {
+  background-color: inherit;
+  border: solid gray 1px;
+  padding: 0.625rem 1rem;
+  border-radius: 0.3rem;
+  font-size: 0.8rem;
+  /* min-width: 160px; */
+  max-width: 30%;
+  flex-grow: 3;
+  cursor: pointer;
+}
+
+.create-music-file-name {
+  max-width: 80%;
+  font-size: 0.65rem;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.create-music-cancel-button {
+  background: none;
+  padding: 0.6rem 2rem;
+  color: gray;
+  cursor: pointer;
+}
+
+.create-music-submit-button {
+  color: black;
+  background-color: var(--green);
+  padding: 0.6rem 2rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}

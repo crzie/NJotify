@@ -1,0 +1,58 @@
+.song-detail-container {
+  background-color: rgb(34, 34, 34);
+  flex-grow: 1;
+  border-radius: 0.6rem;
+  padding: 1rem;
+}
+
+.song-detail-album-image {
+  max-width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 1rem 0 0.4rem;
+  border-radius: 0.6rem;
+}
+
+.song-detail-artist-container {
+  background-color: rgb(45, 45, 45);
+  border-radius: 0.6rem;
+  padding-bottom: 0.1rem;
+}
+
+.song-detail-artist-data {
+  margin: 1rem;
+}
+
+.song-detail-next-queue-container {
+  background-color: rgb(45, 45, 45);
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 0.6rem;
+}
+
+.song-detail-next-song:hover {
+  background-color: rgb(60, 60, 60);
+  cursor: pointer;
+}
+
+.song-detail-next-song-image {
+  width: 3rem;
+  aspect-ratio: 1;
+  border-radius: 0.3rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.song-detail-learn-more {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  margin-top: 1rem;
+  width: 100%;
+  background-color: rgb(39, 39, 77);
+  font-weight: bold;
+  border-radius: 0.5rem;
+  color: white;
+  cursor: pointer;
+}

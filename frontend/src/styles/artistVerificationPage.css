@@ -1,0 +1,36 @@
+.artist-verification-page-container {
+  width: 750px;
+  max-width: 100vw;
+}
+
+.artist-verification-item {
+  max-width: 100%;
+  word-break: break-all;
+}
+
+.artist-verification-banner-image {
+  width: 10rem;
+  height: 10rem;
+  object-fit: contain;
+  border: 1px solid white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.artist-verification-accept-button {
+  background-color: var(--green);
+  color: rgb(53, 53, 53);
+  padding: 0.4rem 1.2rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.artist-verification-reject-button {
+  background-color: var(--red);
+  color: rgb(212, 212, 212);
+  padding: 0.4rem 1.2rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}

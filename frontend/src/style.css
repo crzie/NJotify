@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+div, p, h1, h2, h3, h4, h5, h6, a, input, select, option, textarea {
+  color: white;
+}
+
+:root {
+    --green: #1ed760;
+    --red: #da3030;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: none;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(57, 57, 57);
+  border-radius: 0.2rem;
+}
+
+html, body, #root {
+    height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100%;
+    background-color: rgb(20, 20, 20);
+}
+
+.border {
+    border: solid 1px white;
+}
+
+.hidden {
+    display: none;
+}
+
+.flex, .flex-row {
+    display: flex;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-around {
+    justify-content: space-around;
+}
+
+.justify-evenly {
+    justify-content: space-evenly;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.m-1 {
+    margin: 1rem;
+}
+
+.mx-1 {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.my-1 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.my-half {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.mt-1 {
+    margin-top: 1rem;
+}
+
+.mt-half {
+    margin-top: 0.5rem;
+}
+
+.mb-1 {
+    margin-bottom: 1rem;
+}
+
+.ml-1 {
+    margin-left: 1rem;
+}
+
+.mr-1 {
+    margin-right: 1rem;
+}
+
+.p-1 {
+    padding: 1rem;
+}
+
+.p-half {
+  padding: 0.5rem;
+}
+
+.px-1 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.px-half {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.py-1 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.py-half {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.pt-1 {
+    padding-top: 1rem;
+}
+
+.pb-1 {
+    padding-bottom: 1rem;
+}
+
+.pl-1 {
+    padding-left: 1rem;
+}
+
+.pr-1 {
+    padding-right: 1rem;
+}
+
+.gap-half {
+  gap: 0.5rem;
+}
+
+.gap-1 {
+    gap: 1rem;
+}
+
+.c-white {
+    color: white;
+}
+
+.c-black {
+    color: rgb(20, 20, 20);
+}
+
+.c-red {
+    color: var(--red);
+}
+
+.c-green {
+    color: var(--green);
+}
+
+.bg-white {
+    background-color: white;
+}
+
+.bg-black {
+    background-color: rgb(20, 20, 20);
+}
+
+.bg-red {
+    background-color: var(--red);
+}
+
+.bg-green {
+    background-color: var(--green);
+}
+
+.shadow {
+    -webkit-box-shadow: 2px 2px 4px 1px rgba(0,0,0,0.75);
+    -moz-box-shadow: 2px 2px 4px 1px rgba(0,0,0,0.75);
+    box-shadow: 2px 2px 4px 1px rgba(0,0,0,0.75);
+}
+
+button {
+    border: none;
+    background: none;
+}
+
+.grow {
+    flex-grow: 1;
+}
+
+.self-end {
+    align-self: flex-end;
+}
+
+.full-height {
+    min-height: 100vh;
+}
+
+.rounded {
+  border-radius: 100%;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.select-none {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}

@@ -1,0 +1,100 @@
+.verified-artist-info-container {
+  height: 16rem;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 1.6rem 1rem;
+  text-shadow: 1px 1px 5px black;
+}
+
+.verified-artist-details-container {
+  background: linear-gradient(0deg, rgba(20,20,20,1) 80%, rgba(69,6,6,1) 100%);
+  padding: 1rem;
+}
+
+.verified-artist-verify-logo {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 100%;
+}
+
+.verified-artist-follow-button {
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 0.4rem 1.2rem;
+  border: 1px solid gray;
+  border-radius: 9999px;
+  margin-left: 0.6rem;
+}
+
+.verified-artist-popular-table {
+  display: block;
+  padding-block: 1rem;
+}
+
+.verified-artist-tbody {
+  display: block;
+}
+
+.verified-artist-popular-tr {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 24px 1fr 200px 36px;
+  padding-inline: 1rem;
+}
+
+.verified-artist-popular-tr:hover {
+  background-color: rgb(41, 41, 41);
+  cursor: pointer;
+}
+
+.verified-artist-table-detail {
+  padding: 0.8rem 0;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.verified-artist-popular-album-image {
+  width: 2.2rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.2rem;
+}
+
+.verified-artist-popular-title {
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.verified-artist-album-filter {
+  border-radius: 9999px;
+  background-color: rgb(40, 40, 40);
+  color: rgb(236, 236, 236);
+  padding: 0.3rem 1rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.verified-artist-album-filter-active {
+  background: white;
+  color: black;
+}
+
+.verified-artist-discography-container {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.verified-artist-discography-image {
+  width: 10rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}

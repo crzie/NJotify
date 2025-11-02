@@ -1,0 +1,46 @@
+.add-playlist-page-container {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-playlist-menu-container {
+  background-color: rgb(37, 37, 37);
+  width: 30%;
+  height: 62%;
+  padding: 3rem;
+  /* overflow: scroll; */
+}
+
+.add-playlist-textbox {
+  resize: none;
+  background-color: inherit;
+  border: 1px solid gray;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  min-width: 300px;
+}
+
+.add-playlist-submit-button {
+  color: black;
+  background-color: var(--green);
+  padding: 0.6rem 2rem;
+  border-radius: 2rem;
+  margin-top: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.add-playlist-cancel-button {
+  background: none;
+  margin-top: 1.8rem;
+  padding: 0.6rem 2rem;
+  color: gray;
+  cursor: pointer;
+}
